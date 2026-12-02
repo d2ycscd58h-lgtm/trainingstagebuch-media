@@ -1,3 +1,4 @@
-p_hook.jpg https://images.unsplash.com/photo-1744551472743-efc22070ec1a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
-p_lat.jpg https://images.unsplash.com/photo-1790697497889-54c2ece8de3b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
-p_frau.jpg https://images.unsplash.com/photo-1722925541142-5db2668ca492?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+web-lexikon.jpg https://images.unsplash.com/photo-1734630341082-0fec0e10126c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1400
+web-ratgeber.jpg https://images.unsplash.com/photo-1511871893393-82e9c16b81e3?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1400
+web-rechner.jpg https://images.unsplash.com/photo-1689514226761-336eaf77e311?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1400
+web-gym.jpg https://images.unsplash.com/photo-1623874514711-0f321325f318?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=2000
