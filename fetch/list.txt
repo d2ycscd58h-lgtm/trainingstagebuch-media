@@ -1,5 +1,3 @@
-web-lexikon.jpg https://images.unsplash.com/photo-1734630341082-0fec0e10126c?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1400
-web-ratgeber.jpg https://images.unsplash.com/photo-1511871893393-82e9c16b81e3?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1400
-web-rechner.jpg https://images.unsplash.com/photo-1689514226761-336eaf77e311?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=1400
-web-gym.jpg https://images.unsplash.com/photo-1623874514711-0f321325f318?ixlib=rb-4.1.0&q=80&fm=jpg&crop=entropy&cs=srgb&w=2000
-
+p_busy.jpg https://images.unsplash.com/photo-1637430308606-86576d8fef3c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+p_curl.jpg https://images.unsplash.com/photo-1600878585887-c2b9530999a1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+p_home.jpg https://images.unsplash.com/photo-1586401100295-7a8096fd231a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
