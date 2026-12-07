@@ -1,3 +1,3 @@
-p_busy.jpg https://images.unsplash.com/photo-1637430308606-86576d8fef3c?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
-p_curl.jpg https://images.unsplash.com/photo-1600878585887-c2b9530999a1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
-p_home.jpg https://images.unsplash.com/photo-1586401100295-7a8096fd231a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+p_dl.jpg https://images.unsplash.com/photo-1793393443234-fcd6369b3894?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+p_chalk.jpg https://images.unsplash.com/photo-1672983513236-d1df0f263dfd?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
+p_stack.jpg https://images.unsplash.com/photo-1790094181092-fc275905b370?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1600
