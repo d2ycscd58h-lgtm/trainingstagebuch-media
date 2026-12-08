@@ -1,5 +1,2 @@
-f2_bowl.jpg https://images.unsplash.com/photo-1762631383628-77f92d18b184?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
-f2_salat.jpg https://images.unsplash.com/photo-1719196339826-c66c13ad5b86?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
-f2_bolo.jpg https://images.unsplash.com/photo-1583592655948-4742830f0072?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
-f2_burrito.jpg https://images.unsplash.com/photo-1762631383815-784c04533802?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
-f2_lachs.jpg https://images.unsplash.com/photo-1526471160464-18556e5e7d5f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+f3_bowl_a.jpg https://images.unsplash.com/photo-1700956026134-107cfb1cc7b1?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+f3_bowl_b.jpg https://images.unsplash.com/photo-1700956015209-4735e8bd9163?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
