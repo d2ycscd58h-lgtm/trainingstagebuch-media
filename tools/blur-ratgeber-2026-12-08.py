@@ -37,3 +37,9 @@ import os; os.makedirs(DST, exist_ok=True)
 fix('f_bowl')  # Quelle: f3_bowl_b, Ausschnitt (150,300,1400,1000)
 fix('f_hub', rects=[(545, 395, 820, 560), (0, 165, 255, 375), (0, 455, 300, 610)], rad=12)
 for n in ('f_chili', 'f_oats', 'f_curry', 'f_bolo', 'f_lachs', 'f_pancake', 'f_salat', 'f_eggs', 'f_burrito', 'f_guide', 'f_muscle', 'f_diet'): fix(n)
+
+# Schnelle Rezepte (08.12.2026): Schriftzug am Reibengriff weichzeichnen
+if 'quick' in sys.argv or 'food' in sys.argv:
+    fix('q_hub', rects=[(1110, 455, 1290, 580)], rad=10)
+    # q_wrap: Quelle q_wrap_a, Ausschnitt (60,200,860,760)
+    for n in ('q_shake', 'q_skyr', 'q_toast', 'q_wrap', 'q_egg', 'q_pasta', 'q_quark', 'q_porr'): fix(n)
