@@ -43,3 +43,8 @@ if 'quick' in sys.argv or 'food' in sys.argv:
     fix('q_hub', rects=[(1110, 455, 1290, 580)], rad=10)
     # q_wrap: Quelle q_wrap_a, Ausschnitt (60,200,860,760)
     for n in ('q_shake', 'q_skyr', 'q_toast', 'q_wrap', 'q_egg', 'q_pasta', 'q_quark', 'q_porr'): fix(n)
+
+# Weitere Trainingsrezepte (08.12.2026): keine Markenzeichen, nur verkleinern
+# r_lachs = r_lachs_a Ausschnitt (150,380,1150,934), r_pot = r_pot_b Ausschnitt (0,250,1400,934)
+if 'quick2' in sys.argv or 'food' in sys.argv:
+    for n in ('r_rice', 'r_pot', 'r_curry', 'r_kakao', 'r_omel', 'r_greek', 'r_smoothie', 'r_lachs'): fix(n)
