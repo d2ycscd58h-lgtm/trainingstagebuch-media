@@ -33,6 +33,7 @@ if 'food' not in sys.argv:
 # Ernährungsbereich (08.12.2026): Markenzeichen und Schriftzüge weichzeichnen
 DST = '/home/claude/training-pro/img/ernaehrung/'
 import os; os.makedirs(DST, exist_ok=True)
-fix('f_bowl', rects=[(1190, 60, 1400, 340), (970, 0, 1170, 120)], rad=12)
+# f_bowl ersetzt (passendes Foto ohne Markenzeichen, 08.12.2026); altes Bild als f1_bowl
+fix('f_bowl')  # Quelle: f3_bowl_b, Ausschnitt (150,300,1400,1000)
 fix('f_hub', rects=[(545, 395, 820, 560), (0, 165, 255, 375), (0, 455, 300, 610)], rad=12)
 for n in ('f_chili', 'f_oats', 'f_curry', 'f_bolo', 'f_lachs', 'f_pancake', 'f_salat', 'f_eggs', 'f_burrito', 'f_guide', 'f_muscle', 'f_diet'): fix(n)
