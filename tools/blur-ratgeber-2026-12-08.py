@@ -22,9 +22,17 @@ def deload(d):
     d.polygon([(300, 265), (505, 320), (480, 440), (275, 405)], fill=0)
     ell(d, (780, 560), (195, 215))
     d.polygon([(755, 515), (1000, 560), (1000, 730), (770, 700)], fill=0)
-fix('g_deload', shapes=deload, rad=11)
-fix('g_rest', rects=[(725, 565, 865, 665)], rad=9)
-fix('g_vol', rects=[(1040, 180, 1400, 470), (0, 850, 330, 933), (270, 735, 460, 795), (80, 40, 210, 105)], rad=10)
-fix('g_ss', rects=[(835, 340, 920, 410)], rad=9)
-fix('g_drop', rects=[(1150, 310, 1400, 410)], rad=9)
-for n in ('g_rpe', 'g_wu', 'g_recomp'): fix(n)
+if 'food' not in sys.argv: fix('g_deload', shapes=deload, rad=11)
+if 'food' not in sys.argv: fix('g_rest', rects=[(725, 565, 865, 665)], rad=9)
+if 'food' not in sys.argv: fix('g_vol', rects=[(1040, 180, 1400, 470), (0, 850, 330, 933), (270, 735, 460, 795), (80, 40, 210, 105)], rad=10)
+if 'food' not in sys.argv: fix('g_ss', rects=[(835, 340, 920, 410)], rad=9)
+if 'food' not in sys.argv: fix('g_drop', rects=[(1150, 310, 1400, 410)], rad=9)
+if 'food' not in sys.argv:
+  for n in ('g_rpe', 'g_wu', 'g_recomp'): fix(n)
+
+# Ernährungsbereich (08.12.2026): Markenzeichen und Schriftzüge weichzeichnen
+DST = '/home/claude/training-pro/img/ernaehrung/'
+import os; os.makedirs(DST, exist_ok=True)
+fix('f_bowl', rects=[(1190, 60, 1400, 340), (970, 0, 1170, 120)], rad=12)
+fix('f_hub', rects=[(545, 395, 820, 560), (0, 165, 255, 375), (0, 455, 300, 610)], rad=12)
+for n in ('f_chili', 'f_oats', 'f_curry', 'f_bolo', 'f_lachs', 'f_pancake', 'f_salat', 'f_eggs', 'f_burrito', 'f_guide', 'f_muscle', 'f_diet'): fix(n)
