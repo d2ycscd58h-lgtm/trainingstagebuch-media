@@ -48,3 +48,7 @@ if 'quick' in sys.argv or 'food' in sys.argv:
 # r_lachs = r_lachs_a Ausschnitt (150,380,1150,934), r_pot = r_pot_b Ausschnitt (0,250,1400,934)
 if 'quick2' in sys.argv or 'food' in sys.argv:
     for n in ('r_rice', 'r_pot', 'r_curry', 'r_kakao', 'r_omel', 'r_greek', 'r_smoothie', 'r_lachs'): fix(n)
+
+# Snacks vor dem Training (08.12.2026); s_griess = s_griess_b Ausschnitt (0,1040,1400,1700)
+if 'quick3' in sys.argv or 'food' in sys.argv:
+    for n in ('s_balls', 's_apple', 's_griess'): fix(n)
