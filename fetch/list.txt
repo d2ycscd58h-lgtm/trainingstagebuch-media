@@ -3,3 +3,5 @@ s_balls_b.jpg https://images.unsplash.com/photo-1623227314822-6ab8109b9990?ixlib
 s_apple_a.jpg https://images.unsplash.com/photo-1642339800118-eb551cfa1434?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 s_griess_a.jpg https://images.unsplash.com/photo-1634068221747-e14c0eb75c80?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 s_griess_b.jpg https://images.unsplash.com/photo-1587708062699-8553e1b270ba?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+a_cycle_a.jpg https://images.unsplash.com/photo-1733077151330-a6f3a257926b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+a_food_a.jpg https://images.unsplash.com/photo-1737999183056-20bf6b8952e6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
