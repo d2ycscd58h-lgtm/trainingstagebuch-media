@@ -5,3 +5,7 @@ s_griess_a.jpg https://images.unsplash.com/photo-1634068221747-e14c0eb75c80?ixli
 s_griess_b.jpg https://images.unsplash.com/photo-1587708062699-8553e1b270ba?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 a_cycle_a.jpg https://images.unsplash.com/photo-1733077151330-a6f3a257926b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 a_food_a.jpg https://images.unsplash.com/photo-1737999183056-20bf6b8952e6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_tim_bench.jpg https://images.unsplash.com/photo-1694856677238-07fe09f6e31a?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_tim_sit.jpg https://images.unsplash.com/photo-1584466977773-e625c37cdd50?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_tim_lift.jpg https://images.unsplash.com/photo-1788003759210-ba0f61bc74ac?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_tim_think.jpg https://images.unsplash.com/photo-1611858977757-8f7cdc084d3b?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
