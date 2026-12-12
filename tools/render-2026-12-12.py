@@ -120,7 +120,7 @@ S12 = '/home/claude/work/s12/'
 # Geschichte (Stil „Max-Video“): Problem -> Lösung. Ben ist erfunden, Fotos sind Symbolbilder ohne erkennbare Gesichter.
 # Szenenlängen nach Sprechertext (ca. 5,8 Silben/s bei 1x + Pause am Satzende)
 scenes = [
-    photo_title(MED + 'p_curl_nb.jpg', 'A. Valdivia', 'DAS IST BEN', BLUE, 'Seit einem Jahr\nim Gym', 'Eine Beispielgeschichte', fy=0.35, dur=2.6),
+    photo_title(MED + 'p_ben_db_b.jpg', 'Gordon Cowie', 'DAS IST BEN', BLUE, 'Seit einem Jahr\nim Gym', 'Eine Beispielgeschichte', fy=0.5, dur=2.6),
     photo_title(MED + 'p_tim_sit_blur.jpg', 'Nathan Dumlao', 'BANKDRÜCKEN', ORANGE, 'Seit Monaten\nimmer 60 kg', None, fy=0.5, dur=3.6),
     photo_title(MED + 'p_tim_think.jpg', 'christopher catbagan', 'DAS PROBLEM', ORANGE, 'Was hatte ich\nletztes Mal?', None, fy=0.5, dur=3.3),
     screen(S12 + 't0.png', 'Ben testet das\nTrainingstagebuch', 2.2, cy=1430),
