@@ -1,9 +1,9 @@
-# Aufnahmen für das Geschichte-Video "Tim" (12.12.2026): Tim nutzt die App seit 31.10., Bankdrücken 60 -> 65 kg
+# Aufnahmen für das Geschichte-Video "Ben" (12.12.2026): Ben nutzt die App seit 31.10., Bankdrücken 60 -> 65 kg
 import time, json, datetime as dt
 from playwright.sync_api import sync_playwright
 OUT='/home/claude/work/s12/'; now=int(time.time()*1000); D=2.77
 init=f"""localStorage.setItem('tt_lic',JSON.stringify({{trialStart:{now},key:'demo',inst:'x',ok:true,checked:{now}}}));
-localStorage.setItem('tt_prefs',JSON.stringify({{name:'Tim',accent:'#3987e5',theme:'dark',lang:'de',body:'m',goal:'hyp',wt:{{min:45,eq:'mix',foc:'auto'}}}}));
+localStorage.setItem('tt_prefs',JSON.stringify({{name:'Ben',accent:'#3987e5',theme:'dark',lang:'de',body:'m',goal:'hyp',wt:{{min:45,eq:'mix',foc:'auto'}}}}));
 localStorage.setItem('tt_hints',JSON.stringify({{move:{now},os:'ios',inst:{now},a2hs:{now},bak:{now}}}));localStorage.setItem('tt_lastBackup',JSON.stringify({now}));"""
 # Bankdrücken-Verlauf: Wiederholungen steigen, ab 12 Wdh. +2,5 kg (Regel der App)
 bench=[(60,[8,8,7]),(60,[9,8,8]),(60,[10,9,8]),(60,[11,10,9]),(60,[12,11,10]),(62.5,[8,8,7]),(62.5,[9,8,8]),(62.5,[10,9,9]),(62.5,[11,10,9]),(62.5,[12,11,10]),(62.5,[12,12,11])]

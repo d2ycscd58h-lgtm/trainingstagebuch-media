@@ -5,7 +5,7 @@ W, H, FPS = 1080, 1920, 30
 F = '/usr/share/fonts/truetype/google-fonts/Poppins-'
 MED = '/home/claude/trainingstagebuch-media/incoming/'
 SH = '/home/claude/work/shots/'
-OUT = '/home/claude/work/2026-12-12-tim-geschichte.mp4'
+OUT = '/home/claude/work/2026-12-12-ben-geschichte.mp4'
 
 def font(w, s): return ImageFont.truetype(F + w + '.ttf', s)
 def ease(t): t = max(0, min(1, t)); return 1 - (1 - t) ** 3
@@ -117,13 +117,13 @@ def outro(dur=3.0):
 
 ORANGE, GREEN, BLUE = (255, 122, 40), (60, 200, 120), (80, 160, 255)
 S12 = '/home/claude/work/s12/'
-# Geschichte (Stil „Max-Video“): Problem -> Lösung. Tim ist erfunden, Fotos sind Symbolbilder ohne erkennbare Gesichter.
+# Geschichte (Stil „Max-Video“): Problem -> Lösung. Ben ist erfunden, Fotos sind Symbolbilder ohne erkennbare Gesichter.
 # Szenenlängen nach Sprechertext (ca. 5,8 Silben/s bei 1x + Pause am Satzende)
 scenes = [
-    photo_title(MED + 'p_curl_nb.jpg', 'A. Valdivia', 'DAS IST TIM', BLUE, 'Seit einem Jahr\nim Gym', 'Eine Beispielgeschichte', fy=0.35, dur=2.6),
+    photo_title(MED + 'p_curl_nb.jpg', 'A. Valdivia', 'DAS IST BEN', BLUE, 'Seit einem Jahr\nim Gym', 'Eine Beispielgeschichte', fy=0.35, dur=2.6),
     photo_title(MED + 'p_tim_sit_blur.jpg', 'Nathan Dumlao', 'BANKDRÜCKEN', ORANGE, 'Seit Monaten\nimmer 60 kg', None, fy=0.5, dur=3.6),
     photo_title(MED + 'p_tim_think.jpg', 'christopher catbagan', 'DAS PROBLEM', ORANGE, 'Was hatte ich\nletztes Mal?', None, fy=0.5, dur=3.3),
-    screen(S12 + 't0.png', 'Tim testet das\nTrainingstagebuch', 2.2, cy=1430),
+    screen(S12 + 't0.png', 'Ben testet das\nTrainingstagebuch', 2.2, cy=1430),
     screen(S12 + 't1.png', 'Letztes Mal &\nZiel für heute', 3.8, cy=1030),
     screen(S12 + 't2.png', '+5 kg in 6 Wochen', 2.0, cy=1650, color=(40, 170, 100)),
     photo_title(MED + 'p_tim_lift_b.jpg', 'Mehedi Hasan', 'JEDES MAL', GREEN, 'ein bisschen mehr', None, fy=0.45, dur=3.3),
