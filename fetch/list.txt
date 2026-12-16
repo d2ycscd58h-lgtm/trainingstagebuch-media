@@ -16,3 +16,6 @@ p_pause_phone.jpg https://images.unsplash.com/photo-1719150809816-0e116436c798?i
 p_pause_clock.jpg https://images.unsplash.com/photo-1732917771633-fff965badabe?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 p_pause_stack.jpg https://images.unsplash.com/photo-1790094181092-fc275905b370?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 p_pause_db.jpg https://images.unsplash.com/photo-1582765114730-fe04e8fa43c3?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_plan_couch.jpg https://images.unsplash.com/photo-1709205020094-d804e742a917?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_plan_cal.jpg https://images.unsplash.com/photo-1578625155481-7bc40a6481b6?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_plan_gym.jpg https://images.unsplash.com/photo-1770513649465-2c60c8039806?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
