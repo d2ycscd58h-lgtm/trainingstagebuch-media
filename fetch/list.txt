@@ -22,3 +22,6 @@ p_plan_gym.jpg https://images.unsplash.com/photo-1770513649465-2c60c8039806?ixli
 p_prog_bench.jpg https://images.unsplash.com/photo-1790094180820-f511dd586433?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 p_prog_plate.jpg https://images.unsplash.com/photo-1790094180951-c6f33cee33d9?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
 p_jahr_lights2.jpg https://images.unsplash.com/photo-1577889230500-1fdf53117fdf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_ny_sparkler.jpg https://images.unsplash.com/photo-1609827481403-f5e60468bf0f?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_ny_sunset.jpg https://images.unsplash.com/flagged/photo-1596913873199-64312fa091bf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
+p_ny_bench.jpg https://images.unsplash.com/photo-1733286435492-345949a86965?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=1400
