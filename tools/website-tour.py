@@ -15,15 +15,25 @@ def bar(k, sl=1.0):
     im.paste(s15[f't{k}'].crop((0, 1452, 1080, 1745)), (0, 1452 + int((1 - e) * (1920 - 1452))))
     return im.resize((AW, AH), Image.LANCZOS)
 IM = {'ex0': big('s0'), 'ex1': big('s2'), 'rest0': bar(0), 'rest1': bar(1), 'rest2': bar(2), 'rest3': bar(3), 'rest4': bar(4)}
-for n in ['anim0', 'anim1', 'anim2', 'anim3', 'prog', 'mm', 'home', 'wt', 'pgm', 'food', 'cycle', 'wr0']: IM[n] = sm(n)
+for n in ['prog', 'mm', 'home', 'wt', 'pgm', 'food', 'cycle', 'wr0']: IM[n] = sm(n)
+for n in ['prog', 'mm']: IM[n] = Image.open('/home/claude/work/s30/neu/' + n + '.png').convert('RGB').resize((AW, AH), Image.LANCZOS)   # aus website-tour-bilder.py
 BG = IM['ex0'].getpixel((5, 5))
+# 3D-Fenster der echten App, vorher aufnehmen: website-tour-3d.py 78 benchbb bank 1 1.6  und  54 treadmill lauf 0 .3
+import json, glob
+S30 = '/home/claude/work/s30/'; FILM = {n: [Image.open(f).convert('RGB').resize((AW, AH), Image.LANCZOS) for f in sorted(glob.glob(S30 + n + '/*.jpg'))] for n in ('bank', 'lauf')}
+FING = {n: json.load(open(S30 + n + '/finger.json')) for n in FILM}
+def film(n, u):
+    k = min(len(FILM[n]) - 1, max(0, int(u * FPS + .01))); im = FILM[n][k].copy(); f = FING[n][k]
+    if f[0]:
+        d = ImageDraw.Draw(im, 'RGBA'); x, y = f[1] * AW / 390, f[2] * AW / 390; d.ellipse((x - 19, y - 19, x + 19, y + 19), fill=(255, 255, 255, 80), outline=(255, 255, 255, 235), width=3)
+    return im
 # Schritte: (Bild, Dauer, Beschriftung, Markierung, Tipp, Gruppe)
 L = (0.061, 0.185, 0.934, 0.325)
 st = [('ex0', 0.75, 'Satz in Sekunden eintragen', None, (0.667, 0.576), 'set'), ('ex1', 0.45, None, None, None, 'set'),
       ('barin', 0.35, 'Pause läuft von selbst', None, None, 'set'), ('rest0', 0.55, None, None, None, 'set'), ('rest1', 0.6, None, None, None, 'set'),
       ('rest2', 0.6, None, None, None, 'set'), ('rest3', 0.75, 'Letztes Mal & Ziel im Blick', L, None, 'set'),
       ('rest4', 0.75, None, L, None, 'set')]
-for k in [0, 1, 2, 3, 0, 1]: st.append((f'anim{k}', 0.42, 'Übungen mit Animation' if not any(x[0].startswith('anim') for x in st) else None, None, None, 'anim'))
+st += [('bank', 2.55, 'Übungen in 3D erklärt', None, None, 'bank'), ('lauf', 1.7, None, None, None, 'lauf')]
 st += [('prog', 1.6, 'Fortschritt & Rekorde', None, None, 'prog'), ('mm', 1.6, 'Muskelkarte', None, None, 'mm'),
        ('home', 0.8, 'Was trainiere ich heute?', None, (0.5, 0.394), 'wt'), ('wt', 1.6, None, None, None, 'wt'),
        ('pgm', 1.6, 'Fertige Trainingspläne', None, None, 'pgm'), ('food', 1.6, 'Rezepte & Meal-Prep', None, None, 'food'),
@@ -35,6 +45,7 @@ T = t
 def ease(x): x = max(0, min(1, x)); return 1 - (1 - x) ** 3
 def app_img(s, t):
     if s['n'] == 'barin': return bar(0, (t - s['t0']) / 0.35)
+    if s['n'] in FILM: return film(s['n'], t - s['t0'])
     return IM[s['n']]
 def group_start(i):
     j = i
@@ -44,11 +55,11 @@ def frame_app(t):
     i = max(k for k, s in enumerate(tl) if s['t0'] <= t); s = tl[i]
     im = app_img(s, t).copy()
     # sanftes Heranzoomen in jeder Gruppe -> immer Bewegung
-    g0, g1 = group_start(i); p = (t - g0) / max(0.1, g1 - g0); z = 1 + 0.045 * p
+    g0, g1 = group_start(i); p = (t - g0) / max(0.1, g1 - g0); z = 1 if s['g'] in FILM else 1 + 0.045 * p
     if z > 1.001:
         w2, h2 = int(AW / z), int(AH / z); im = im.crop(((AW - w2) // 2, (AH - h2) // 2, (AW - w2) // 2 + w2, (AH - h2) // 2 + h2)).resize((AW, AH), Image.BILINEAR)
     # kurzer Überblendeffekt innerhalb einer Gruppe
-    if i > 0 and tl[i - 1]['g'] == s['g'] and tl[i - 1]['n'] != s['n'] and t - s['t0'] < 0.12 and not s['n'].startswith('anim') and s['n'] != 'barin':
+    if i > 0 and tl[i - 1]['g'] == s['g'] and tl[i - 1]['n'] != s['n'] and t - s['t0'] < 0.12 and s['n'] != 'barin':
         pass
     d = ImageDraw.Draw(im, 'RGBA')
     if s['hl']:
